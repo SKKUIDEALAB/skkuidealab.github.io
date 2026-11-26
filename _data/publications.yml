@@ -624,6 +624,11 @@
   venue: "IEEE TCE"
   group: international
 
+- title: "HBM2 기반 Processing-in-Memory 연산 모델을 이용한 GEMV, GEMM 및 SpMV 트래픽 감소 분석"
+  authors: "김승현, 한태희"
+  info: "대한전자공학회 하계학술대회, pp. 589-593, 2026년 6월, 제주"
+  group: domestic
+
 - title: "이종 가속기 환경에서의 대규모 언어 모델 추론을 위한 이질성 인지형 스케줄링 및 통신 기법"
   authors: "홍혜택, 한태희"
   info: "전자공학회논문지 제 63권 제 5호, pp. 40-58, 2026년 5월"
